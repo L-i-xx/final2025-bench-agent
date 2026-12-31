@@ -1,0 +1,10 @@
+node_modules/
+agent-sea.exe
+agent-sea-bundle.js
+sea-prep.blob
+agent-debug.txt
+agent-trace.jsonl
+selftest-empty/
+full-run-*.log
+*.log
+search-config.local.json
